@@ -1,0 +1,59 @@
+{
+  "description": "GRACE final dataset \u2014 clean train/test with no question overlap",
+  "test": {
+    "total_traces": 437,
+    "total_steps": 2044,
+    "unfaithful_steps": 766,
+    "unfaithful_pct": 37.5,
+    "per_dataset": {
+      "logiqa": {
+        "traces": 106,
+        "steps": 545,
+        "unfaithful": 160
+      },
+      "musique": {
+        "traces": 106,
+        "steps": 486,
+        "unfaithful": 214
+      },
+      "reclor": {
+        "traces": 114,
+        "steps": 574,
+        "unfaithful": 177
+      },
+      "wiki2multihop": {
+        "traces": 111,
+        "steps": 439,
+        "unfaithful": 215
+      }
+    }
+  },
+  "train": {
+    "total_traces": 6915,
+    "total_steps": 29612,
+    "unfaithful_steps": 6342,
+    "unfaithful_pct": 21.4,
+    "per_dataset": {
+      "logiqa": {
+        "traces": 2174,
+        "steps": 10337,
+        "unfaithful": 1968
+      },
+      "musique": {
+        "traces": 1801,
+        "steps": 7113,
+        "unfaithful": 2432
+      },
+      "reclor": {
+        "traces": 1842,
+        "steps": 8095,
+        "unfaithful": 1072
+      },
+      "wiki2multihop": {
+        "traces": 1098,
+        "steps": 4067,
+        "unfaithful": 870
+      }
+    }
+  }
+}
